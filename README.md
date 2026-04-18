@@ -1,0 +1,1 @@
+Compatible with [Better BibTeX](https://retorque.re/zotero-better-bibtex/) keys. Without BBT, makes `etal` more reliable for BibTeX than the [default CSL](https://github.com/citation-style-language/styles/blob/master/bibtex.csl).
